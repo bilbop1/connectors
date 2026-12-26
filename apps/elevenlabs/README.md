@@ -119,7 +119,7 @@ Each named export is the consumer-facing `(input, opts) => Promise<{ data, meta 
 import { textToSpeech } from "@zapier/elevenlabs-connector";
 
 const { data } = await textToSpeech(
-  { voice_id: "JBFqnCBsd6RMkjVDRZzb", text: "Welcome to the show." },
+  { voice_id: "6WwXjDDEMyNmFG95zycZ", text: "Welcome to the show." },
   { connection: "env:<ENV_VAR>" },
 );
 // data.audio_path — local MP3 file; data.history_item_id — re-download key.
